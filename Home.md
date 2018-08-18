@@ -1,1 +1,3 @@
-Welcome to the mod.js wiki!
+# Mod.js
+## 简介
+这是一个基于js、jQuery的简单API文档类页面渲染函数库，实现类似于wiki页面的效果，两年前自己编写的，肯定技术方面和思想方面是比较落后的。
